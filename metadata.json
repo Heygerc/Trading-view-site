@@ -1,0 +1,7 @@
+{
+  "name": "TradingCore",
+  "description": "Real-time global financial markets dashboard with indices, stocks, crypto, forex, and economic heatmap tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
